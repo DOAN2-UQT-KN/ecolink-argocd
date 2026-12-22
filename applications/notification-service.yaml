@@ -19,7 +19,7 @@ spec:
       valuesObject:
         image:
           repository: uqtri/notification-service
-          tag: 20261203-145345-d33f7b4
+          tag: 20261222-044621-0076a9d
   syncPolicy:
     automated:
       prune: true
