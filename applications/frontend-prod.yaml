@@ -19,7 +19,7 @@ spec:
       valuesObject:
         image:
           repository: uqtri/ecolink-client
-          tag: 20261224-080451-eb73d82
+          tag: 20261224-111040-749be2f
         replicaCount: 1
         service:
           targetPort: 3000
