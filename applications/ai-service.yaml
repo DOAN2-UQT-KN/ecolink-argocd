@@ -19,7 +19,7 @@ spec:
       valuesObject:
         image:
           repository: uqtri/ai-service
-          tag: 20261228-110502-91f44d7
+          tag: 20261228-115243-5f3e00c
   syncPolicy:
     automated:
       prune: true
