@@ -19,7 +19,7 @@ spec:
       valuesObject:
         image:
           repository: uqtri/reward-service
-          tag: 20261228-080137-21d6e4b
+          tag: 20261228-135737-ff19903
   syncPolicy:
     automated:
       prune: true
