@@ -19,7 +19,7 @@ spec:
       valuesObject:
         image:
           repository: uqtri/incident-service
-          tag: 20261228-100235-9896b09
+          tag: 20261228-102639-c9b7063
   syncPolicy:
     automated:
       prune: true
