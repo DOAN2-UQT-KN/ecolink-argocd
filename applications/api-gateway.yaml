@@ -19,7 +19,7 @@ spec:
       valuesObject:
         image:
           repository: uqtri/api-gateway
-          tag: 20261228-075410-bb4af22
+          tag: 20261228-081948-527eaf0
         ingress:
           enabled: true
           className: traefik
