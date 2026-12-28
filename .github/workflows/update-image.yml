@@ -49,4 +49,10 @@ jobs:
           fi
 
           git commit -m "chore: update image tag to ${{ github.event.client_payload.tag }}"
-          git push 
+
+          # Two services can finish building at the same time; take the other commit in and retry.
+          for attempt in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1

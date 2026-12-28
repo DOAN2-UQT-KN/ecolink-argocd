@@ -19,7 +19,7 @@ spec:
       valuesObject:
         image:
           repository: uqtri/identity-service
-          tag: 20261228-091044-b68e424
+          tag: 20261228-112109-0ab214d
   syncPolicy:
     automated:
       prune: true
